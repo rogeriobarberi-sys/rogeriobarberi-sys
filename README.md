@@ -4,7 +4,7 @@
 
 Driving strategic business outcomes through a deeply **data-driven** approach built upon 30 years of IT leadership. Throughout my career as an IT Director and Manager, I have engineered structured data indicators, optimized large-scale relational databases, and utilized data analytics to streamline business operations and performance metrics.
 
-Today, I leverage the modern data stack—using **Python automation, SQL, and Data Science**—to transform raw datasets into advanced business intelligence, predictive models, and strategic tools for pricing and market optimization.
+Today I build with the modern AI stack. I use **Python, SQL and Data Science** for business intelligence, predictive models and pricing strategy, and **AI-assisted development (Claude Code)** to ship production software end to end: multi-tenant SaaS assistants, media-automation pipelines and a complete mobile games built in Godot 4 and Supabase.
 
 ---
 
