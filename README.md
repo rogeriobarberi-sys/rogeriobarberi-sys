@@ -1,6 +1,6 @@
 # Hi there, I'm Rogério Barberi 👋
 
-### ** IT Executive | IT Strategist | Generative AI & Workflow Automation | Data Science & BI **
+### IT Executive & Strategist · Generative AI & Automation · Data Science & BI ·
 
 Driving strategic business outcomes through a deeply **data-driven** approach built upon 30 years of IT leadership. Throughout my career as an IT Director and Manager, I have engineered structured data indicators, optimized large-scale relational databases, and utilized data analytics to streamline business operations and performance metrics.
 
